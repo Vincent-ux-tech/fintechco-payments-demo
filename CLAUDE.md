@@ -27,5 +27,5 @@ settled in USD. Python 3.9+, standard library only, no network calls.
 
 - Small pull requests, one concern each.
 - Every bug fix comes with a regression test that fails before the fix.
-- Never commit secrets. Configuration secrets are provided by the platform, not read from files.
+- Never commit secrets.
 - Nothing is deployed from a workstation: changes ship through a reviewed PR and CI.
