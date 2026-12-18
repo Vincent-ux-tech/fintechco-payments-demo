@@ -7,8 +7,9 @@ settled in USD. Python 3.9+, standard library only, no network calls.
 
 - `payments/ledger.py`: the USD posting of a EUR payment. **The ledger is authoritative.**
 - `payments/checkout.py`: the checkout response (posted amount and receipt amount).
-- `payments/receipt.py`: the customer-facing amount on digital receipts.
+- `payments/receipt.py`: the customer-facing amount on digital receipts (the ledger posting itself).
 - `payments/quotes.py`: indicative FX quotes (synthetic, deterministic table).
+- `payments/rate_lock.py`: 24-hour EURUSD rate locks (single use, refused at expiry); `checkout.settle_locked` settles at a locked rate.
 - `tests/`: unit tests. `docs/runbooks/`: operational runbooks.
 
 ## Accounting contract
